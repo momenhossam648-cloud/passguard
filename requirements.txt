@@ -1,0 +1,9 @@
+# Core
+rich>=13.7.0
+
+# Optional web dashboard
+flask>=3.0.0
+
+# Dev/test
+pytest>=8.0.0
+ruff>=0.6.0
